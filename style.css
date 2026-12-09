@@ -1,0 +1,166 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f5f9;
+    color: #222;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* LOGIN AND REGISTER */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.auth-box {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.auth-box h1 {
+    color: #1769aa;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.auth-box h2 {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background: #1769aa;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #0d4777;
+}
+
+.auth-box button {
+    width: 100%;
+}
+
+.auth-box p {
+    margin-top: 15px;
+}
+
+a {
+    color: #1769aa;
+}
+
+/* HEADER */
+
+header {
+    background: #1769aa;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logout-btn {
+    background: #d93025;
+    margin: 0;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+    padding: 30px 5%;
+}
+
+.dashboard h2 {
+    margin: 20px 0;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 10px #0001;
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+.product p {
+    color: #666;
+}
+
+/* CART */
+
+.cart {
+    background: white;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0001;
+}
+
+.cart ul {
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+.cart li {
+    margin-bottom: 8px;
+}
+
+@media (max-width: 500px) {
+    header h1 {
+        font-size: 20px;
+    }
+
+    .dashboard {
+        padding: 20px 4%;
+    }
+}

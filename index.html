@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DELGADO ONLINE SHOP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOGIN PAGE -->
+    <section id="loginPage" class="auth-container">
+        <div class="auth-box">
+            <h1>DELGADO ONLINE SHOP</h1>
+            <h2>Login</h2>
+
+            <input type="email" id="loginEmail" placeholder="Email">
+            <input type="password" id="loginPassword" placeholder="Password">
+
+            <button onclick="login()">Login</button>
+
+            <p>Don't have an account?
+                <a href="#" onclick="showRegister()">Sign Up</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- REGISTER PAGE -->
+    <section id="registerPage" class="auth-container hidden">
+        <div class="auth-box">
+            <h1>Create Account</h1>
+
+            <input type="text" id="registerName" placeholder="Full Name">
+            <input type="email" id="registerEmail" placeholder="Email">
+            <input type="password" id="registerPassword" placeholder="Password">
+            <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+            <button onclick="register()">Sign Up</button>
+
+            <p>Already have an account?
+                <a href="#" onclick="showLogin()">Login</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- SHOP DASHBOARD -->
+    <section id="shopPage" class="hidden">
+
+        <header>
+            <h1>DELGADO ONLINE SHOP</h1>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </header>
+
+        <main class="dashboard">
+            <h2>Welcome to Your Dashboard!</h2>
+            <p id="welcomeMessage">Welcome!</p>
+
+            <h2>Our Products</h2>
+
+            <div class="products">
+
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="T-shirt">
+                    <h3>Classic T-Shirt</h3>
+                    <p>Comfortable everyday shirt.</p>
+                    <h3>₱250</h3>
+                    <button onclick="addToCart('Classic T-Shirt', 250)">Add to Cart</button>
+                </div>
+
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoes">
+                    <h3>Sports Shoes</h3>
+                    <p>Comfortable casual shoes.</p>
+                    <h3>₱800</h3>
+                    <button onclick="addToCart('Sports Shoes', 800)">Add to Cart</button>
+                </div>
+
+                <div class="product">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500" alt="Bag">
+                    <h3>Travel Bag</h3>
+                    <p>Useful bag for everyday use.</p>
+                    <h3>₱500</h3>
+                    <button onclick="addToCart('Travel Bag', 500)">Add to Cart</button>
+                </div>
+
+            </div>
+
+            <!-- SHOPPING CART -->
+            <div class="cart">
+                <h2>My Shopping Cart</h2>
+                <ul id="cartItems"></ul>
+                <h3>Total: ₱<span id="total">0</span></h3>
+                <button onclick="checkout()">Checkout</button>
+            </div>
+        </main>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
